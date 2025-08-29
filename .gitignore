@@ -1,0 +1,12 @@
+# Node
+node_modules
+
+# Supabase
+.supabase
+supabase/functions/_temp
+
+# Vercel
+.vercel
+
+# Local Env Files
+.env*.local
